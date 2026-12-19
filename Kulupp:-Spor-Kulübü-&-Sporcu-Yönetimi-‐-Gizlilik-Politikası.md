@@ -7,6 +7,7 @@ Uygulama, spor kulüplerinin faaliyetlerini yürütmek, antrenman yoklamaların�
 • Ödeme ve Aidat Belgeleri: Kulüp aidat borç durumları ve veliler tarafından yüklenen banka dekontu görselleri. (Uygulamamız kredi kartı numarası, son kullanma tarihi veya CVV gibi hassas bankacılık verilerini kaydetmez ve saklamaz).
 • Yoklama ve Katılım Kayıtları: Sporcuların antrenman seanslarına ve turnuva/etkinliklere katılım (RSVP) durumları.
 • Cihaz ve Bildirim Bilgileri: Kulüp duyuruları ve önemli bilgilendirmeler için Firebase Cloud Messaging (FCM) anlık bildirim cihaz tokenları.
+• İsteğe Bağlı Kimlik Bilgisi: Yalnızca spor kulübünün federasyon/lisans işlemleri için gerekli görmesi halinde isteğe bağlı olarak girilen Veli T.C. Kimlik Numarası. (Fiziksel ölçümler ve banka dekontu görselleri de tamamen isteğe bağlıdır.)
 2. BİLGİLERİN KULLANIM AMAÇLARI
 Toplanan veriler yalnızca aşağıdaki meşru amaçlarla kullanılır:
 • Sporcuların antrenman yoklamalarının alınması ve seans takibinin yapılması,
@@ -23,10 +24,11 @@ Uygulamamız çocuk sporcuların gelişim takibini içerdiğinden çocukların g
 • Depolama / Galeri Erişimi: Yalnızca velinin banka havalesi dekontunu sisteme yükleyebilmesi amacıyla fotoğraf seçimi için kullanılır.
 5. VERİ GÜVENLİĞİ VE SAKLAMA
 Verileriniz, Google Cloud ve Firebase altyapısında SSL/TLS 256-bit uçtan uca şifreleme ile korunmaktadır. Her spor kulübünün verisi çok kiracılı (multi-tenant) güvenlik kurallarıyla izole edilmiştir; bir kulübün veya velinin başka bir kulübün veya sporcunun verisine erişmesi teknik güvenlik kurallarıyla engellenmiştir.
+Veri Sorumlusu ve Saklama Süresi: Sporcu, veli ve antrenör verilerinin KVKK kapsamındaki Veri Sorumlusu ilgili spor kulübüdür; Kulupp teknik altyapı sağlayan Veri İşleyen sıfatıyla hareket eder. Veriler, hizmetin sunulması amacıyla Google Cloud / Firebase yurt dışı sunucularında şifreli olarak saklanır; kulüp hesabı silindiğinde veya geçerli silme talebi ulaştığında KVKK m. 7 uyarınca silinir veya anonimleştirilir.
 6. VERİLERİN PAYLAŞIMI
 Kişisel verileriniz hiçbir koşulda ticari amaçla satılmaz, kiralanmaz veya üçüncü parti reklam ağlarıyla paylaşılmaz. Veriler yalnızca uygulamanın teknik altyapısını sağlayan servis sağlayıcılar (Google Firebase) haricinde üçüncü şahıslarla paylaşılmaz.
 7. KULLANICI HAKLARI VE VERİ SİLME
-KVKK ve Google Play politikaları uyarınca; kullanıcılar diledikleri zaman kişisel verilerinin silinmesini, düzeltilmesini veya hesaplarının tamamen kapatılmasını talep etme hakkına sahiptir. Hesap ve veri silme taleplerinizi aşağıdaki iletişim adresimizden bize iletebilirsiniz.
+KVKK m. 11 ve Google Play politikaları uyarınca kullanıcılar diledikleri zaman kişisel verilerinin silinmesini, düzeltilmesini veya hesaplarının tamamen kapatılmasını talep edebilir. Taleplerinizi uygulama içindeki KVKK & Hesap Silme menüsünden tek tıkla iletebilir veya schoolariumsoft@gmail.com adresine e-posta gönderebilirsiniz. Silme talepleri en geç 30 gün içinde işleme alınarak sonuçlandırılır.
 8. İLETİŞİM
 Gizlilik Politikası veya kişisel verileriniz ile ilgili her türlü soru için bizimle iletişime geçebilirsiniz:
 • E-posta: schoolariumsoft@gmail.com
