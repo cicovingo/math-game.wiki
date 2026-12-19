@@ -1,23 +1,36 @@
-# Gizlilik Politikası (Aile Politikası Uyumlu)
-Math Snake, küçük yaştaki oyuncularımızın gizliliğini korumayı taahhüt eder.
-1. **Kişisel Veri Yoktur:** Gerçek ad, e-posta adresi veya telefon numarası gibi kişisel olarak tanımlanabilir hiçbir bilgi (PII) toplamıyor veya talep etmiyoruz.
-2. **Anonim Oyun Deneyimi:** Online skorlar ve liderlik tabloları için anonim takma adlar (Oyuncu) kullanılır. Bu veriler **Google Firebase** üzerinden güvenli ve anonim olarak saklanır.
-3. **Çocuk Dostu Reklamlar:** Aileler için onaylı bir SDK olan **Google AdMob** kullanıyoruz. Tüm reklamlar "çocuklara yönelik" olarak etiketlenmiştir ve **G (Genel İzleyici)** reytingi ile kısıtlanmıştır. Çocuklar için ilgi alanına dayalı reklamlar kullanılmaz.
-4. **Analiz:** Oyun performansını artırmak için Firebase Analytics üzerinden anonim teknik veriler toplanabilir (Kişisel veri içermez).
-Math Snake'i kullanarak, **COPPA** ve **GDPR-K** (Çocuk Verilerini Koruma) kurallarına uygun bu politikayı kabul etmiş sayılırsınız.
+## Gizlilik Politikası (KVKK ve Aile Politikası Uyumlu)
 
-# Privacy Policy (Updated for Families Policy)
-Math Snake is dedicated to protecting the privacy of our younger players. 
-1. **No Personal Information:** We do NOT collect, request, or store any personally identifiable information (PII) such as real names, email addresses, or phone numbers.
-2. **Anonymous Gameplay:** Online scores and leaderboard rankings use anonymous guest nicknames and randomly generated identifiers stored securely via **Google Firebase**.
-3. **Child-Friendly Ads:** We use **Google AdMob**, a certified ad SDK for families. All ads are tagged as child-directed and restricted to **G (General Audience)** ratings. We do not use interest-based advertising or remarketing for children.
-4. **Analytics:** We may use anonymous technical data via Firebase Analytics to improve game performance, ensuring it remains non-PII compliant.
-By using Math Snake, you agree to this kid-safe policy in compliance with **COPPA** and **GDPR-K**.
+**Math Snake**, kullanıcılarımızın ve özellikle küçük yaştaki oyuncularımızın gizliliğini korumayı taahhüt eder.
 
-# سياسة الخصوصية (متوافقة مع سياسة العائلة)
-تلتزم لعبة Math Snake بحماية خصوصية لاعبينا الصغار.
-1. **لا توجد معلومات شخصية:** نحن لا نجمع أو نطلب أو نخزن أي معلومات تعريف شخصية مثل الأسماء الحقيقية أو عناوين البريد الإلكتروني أو أرقام الهواتف.
-2. **اللعب المجهول:** تستخدم نتائج اللعب عبر الإنترنت لوحات المتصدرين أسماء مستعارة مجهولة (مثل "لاعب") ويتم تخزينها بشكل آمن عبر **Google Firebase**.
-3. **إعلانات مناسبة للأطفال:** نستخدم **Google AdMob**، وهو برنامج إعلاني معتمد للعائلات. يتم تصنيف جميع الإعلانات على أنها موجهة للأطفال ومقتصرة على تصنيف **G (الجمهور العام)**.
-4. **التحليلات:** قد نستخدم بيانات تقنية مجهولة المصدر عبر Firebase Analytics لتحسين أداء اللعبة.
-باستخدام Math Snake، فإنك توافق على هذه السياسة الآمنة للأطفال وفقًا لقوانين **COPPA** و **GDPR-K**.
+- **Veri Sorumlusu ve İletişim:** SchoolariumSoft — E-posta: schoolariumsoft@gmail.com
+- **Kişisel Veri Toplanmaz:** Gerçek ad-soyad, e-posta adresi, telefon numarası, konum veya hassas cihaz kimliği gibi doğrudan kişisel veri talep etmiyoruz.
+- **Çevrimdışı ve Online Oyun Verileri:** Çevrimdışı modda skor, altın ve yılan renkleri yalnızca cihazınızda tutulur. Online modda ise liderlik tablosu ve odalar için anonim bir Firebase kimliği (UID), seçtiğiniz takma ad (lütfen gerçek adınızı kullanmayın) ve oyun skorlarınız yurt dışındaki Google Firebase (Authentication ve Cloud Firestore) sunucularında saklanır.
+- **Çocuk Dostu Reklamlar:** Google AdMob üzerinden yalnızca çocuklara yönelik etiketlenmiş (`child-directed`) ve G (Genel İzleyici) dereceli, kişiselleştirilmemiş reklamlar gösterilir.
+- **Veri Silme ve Haklarınız (KVKK m.11):** Online Profil ekranındaki **"Online Verilerimi Sil"** butonuyla online verilerinizi ve anonim oturumunuzu istediğiniz an silebilir veya `schoolariumsoft@gmail.com` adresinden bize ulaşabilirsiniz.
+- **Uyumluluk:** Bu politika 6698 sayılı KVKK, COPPA ve GDPR-K kurallarına uygun olarak hazırlanmıştır.
+
+---
+
+## Privacy Policy (KVKK & Families Policy Compliant)
+
+**Math Snake** is dedicated to protecting the privacy of all users, especially younger players.
+
+- **Data Controller & Contact:** SchoolariumSoft — Email: schoolariumsoft@gmail.com
+- **No Personal Information (PII):** We do NOT collect, request, or store real names, email addresses, phone numbers, precise location, or sensitive device identifiers.
+- **Offline & Online Gameplay Data:** Offline scores, coins, and skins are stored locally on your device only. Online Arena uses an anonymous Firebase UID, your chosen nickname (please avoid using your real name), and game scores stored on Google Firebase (Authentication & Cloud Firestore) servers.
+- **Child-Friendly Ads:** We use Google AdMob configured as child-directed and restricted to G (General Audience) ratings. Interest-based advertising and remarketing are disabled.
+- **Data Deletion & Your Rights:** You can permanently delete your online profile and anonymous session anytime via **"Delete My Online Data"** in Online Profile, or by contacting `schoolariumsoft@gmail.com`.
+- **Compliance:** Math Snake complies with COPPA, GDPR-K, and KVKK (Turkish Data Protection Law No. 6698).
+
+---
+
+## سياسة الخصوصية (متوافقة مع سياسة العائلة وKVKK)
+
+تلتزم لعبة **Math Snake** بحماية خصوصية جميع المستخدمين وخاصة اللاعبين الصغار.
+
+- **مسؤول البيانات والتواصل:** SchoolariumSoft — البريد الإلكتروني: schoolariumsoft@gmail.com
+- **لا توجد معلومات شخصية:** نحن لا نجمع أو نطلب أو نخزن الأسماء الحقيقية أو عناوين البريد الإلكتروني أو أرقام الهواتف أو الموقع الجغرافي.
+- **بيانات اللعب دون اتصال وعبر الإنترنت:** يتم حفظ النتائج والعملات وألوان الثعبان في الوضع غير المتصل على جهازك فقط. في الساحة عبر الإنترنت، يُستخدم معرف Firebase مجهول واسمك المستعار (يرجى تجنب استخدام اسمك الحقيقي) ونتائجك على خوادم Google Firebase (Authentication وCloud Firestore).
+- **إعلانات مناسبة للأطفال:** نستخدم Google AdMob مضبوطاً كإعلانات موجهة للأطفال بتصنيف G (الجمهور العام) وبدون إعلانات مخصصة.
+- **حذف البيانات وحقوقك:** يمكنك حذف ملفك الشخصي وبياناتك عبر الإنترنت في أي وقت عبر زر **"حذف بياناتي عبر الإنترنت"** في صفحة الملف الشخصي، أو بالتواصل عبر `schoolariumsoft@gmail.com`.
+- **الامتثال:** تتوافق هذه السياسة مع قوانين COPPA وGDPR-K وKVKK.
